@@ -1,0 +1,7 @@
+{
+  "name": "sofra.",
+  "description": "Premium artisanal culinary marketplace connecting gastronomic artisans with local tables.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
